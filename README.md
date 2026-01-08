@@ -46,7 +46,7 @@ cp NotificationHaptic.lplug4 ~/Library/Application\ Support/Logi/LogiPluginServi
 
 ## 🖱️ Notification Click Feature
 
-This plugin project includes a companion app, `ClickNotification.app`, which allows you to programmatically "click" the most recent notification banner by pressing a button on your mouse.
+This plugin project includes a companion app, `ClickNotification.app`, which allows you to programmatically "click" the most recent notification banner by pressing a button on your mouse **(without moving your cursor)**.
 
 ### Setup Instructions
 
@@ -64,7 +64,7 @@ This plugin project includes a companion app, `ClickNotification.app`, which all
 3. Select **"Open Application"** from the action list.
 4. Browse and select `ClickNotification.app`.
 
-Now, whenever a notification banner appears, pressing that button will simulate a click on the notification!
+Now, whenever a notification banner appears, pressing that button will instantly trigger the notification action **without modifying your mouse position**!
 
 ## 🔧 How It Works
 
