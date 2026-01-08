@@ -44,6 +44,28 @@ cp NotificationHaptic.lplug4 ~/Library/Application\ Support/Logi/LogiPluginServi
 
 > **Note**: Button assignment is optional. Once the plugin is loaded, notification detection starts automatically.
 
+## 🖱️ Notification Click Feature
+
+This plugin project includes a companion app, `ClickNotification.app`, which allows you to programmatically "click" the most recent notification banner by pressing a button on your mouse.
+
+### Setup Instructions
+
+1. **Locate the App**: Find `ClickNotification.app` in the project root directory.
+2. **Grant Permissions (One-time)**:
+    - Double-click `ClickNotification.app` to run it manually.
+    - macOS will ask for **Accessibility (System Events)** permissions.
+    - Click **Allow/Grant** (or Open System Settings > Privacy & Security > Accessibility and enable it).
+3. **Dismiss Debug Alert** (If applicable): If a debug alert appears saying "No windows found", that is normal if no notification is showing. Just dismiss it.
+
+### Assigning to Mouse Button
+
+1. Open **Logi Options+**.
+2. Select your mouse and choose the button you want to use (e.g., Forward button).
+3. Select **"Open Application"** from the action list.
+4. Browse and select `ClickNotification.app`.
+
+Now, whenever a notification banner appears, pressing that button will simulate a click on the notification!
+
 ## 🔧 How It Works
 
 1. The plugin monitors the NotificationCenter process using macOS's `log stream` command
@@ -113,4 +135,3 @@ MIT License - Copyright © 2025 hyunjun.kim
 ---
 
 **Enjoy!** 🎉
-
